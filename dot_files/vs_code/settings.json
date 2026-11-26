@@ -1,0 +1,27 @@
+{
+    "micropico.syncFolder": "pico",
+    // Auto-save all files 1 second (1000 ms) after you stop typing
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+
+    // 80-character ruler across standard text editors AND Jupyter Notebook cells
+    "editor.rulers": [80],
+    "notebook.editorOptionsCustomizations": {
+      "editor.rulers": [80]
+    },
+
+    // Language-specific overrides for Python, Jupyter Notebooks, and Java
+    "[python]": {
+      "editor.lineNumbers": "on",
+      "editor.tabSize": 4,
+      "editor.insertSpaces": true,
+      "editor.detectIndentation": false
+    },
+    "[jupyter]": {
+      "editor.lineNumbers": "on"
+    },
+    "notebook.lineNumbers": "on",
+    "[java]": {
+      "editor.lineNumbers": "on"
+    }
+}
